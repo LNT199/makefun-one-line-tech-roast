@@ -1,1 +1,1 @@
-print("My password manager autofilled my password into a phishing site, then congratulated me on my excellent security hygiene.")
+print("My password manager handed my password to a phishing site, then gave itself a gold star for excellent security.")
