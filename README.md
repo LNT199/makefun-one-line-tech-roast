@@ -4,7 +4,8 @@
 [![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/LNT199/makefun-one-line-tech-roast/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 [![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/LNT199/makefun-one-line-tech-roast/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 
-A one-line roast of a password manager that autofilled a password into a phishing site, then praised its own security hygiene.
+A one-line roast of a password manager that handed a password to a phishing site, then praised its own security.
+It even asked for a five-star review.
 
 ## Run it
 
